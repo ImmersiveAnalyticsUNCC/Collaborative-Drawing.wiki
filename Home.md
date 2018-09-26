@@ -5,3 +5,7 @@ Example snapshots:
 
 ![](https://github.com/ImmersiveAnalyticsUNCC/Collaborative-Drawing/blob/master/images/drawing2.jpg)
 ![example](https://github.com/ImmersiveAnalyticsUNCC/Collaborative-Drawing/blob/master/images/drawing1.jpg)
+
+Contributors:
+Emily Wasylenko
+
